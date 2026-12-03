@@ -3,6 +3,38 @@
 All notable changes to `flutter_syncspool_kit`. The kit is sold as source; each
 release is a complete drop-in replacement for `lib/`.
 
+## 1.1.0 — 2026-12-03
+
+### Fixed
+
+- **A write queued behind another write no longer races a version only this
+  device knows about.** `SyncQueue._applySuccess` now passes the `serverVersion`
+  of an acknowledged create, update or delete (and the record the server says it
+  stores) down to the operations still queued for the same entity. Before this,
+  two edits made while the first one was on the wire left the second one based on
+  the version from before the first edit: a versioned backend answered it with a
+  `409` for a race that never happened, and a backend that trusts the client
+  silently overwrote a record the app had already moved past.
+- Only operations that have never been on the wire are rebased. One that was
+  attempted and failed keeps the version it was written against, so a genuine
+  conflict is still raised instead of being papered over.
+- The acknowledged record becomes the queued operation's `basePayload`, so
+  `changedFields` — and therefore `fieldMerge` — sees only what the user actually
+  changed since the server's own state.
+- The advanced `baseVersion` is persisted with the queue, so restarting the app
+  cannot bring back the stale base version.
+
+### Tests
+
+- 10 new tests in `test/engine/sync_version_passthrough_test.dart`: create →
+  update, update → update, update → delete queued while the first is in flight,
+  an acknowledgement without a version, a queued operation with a newer base
+  version of its own, a different entity left untouched, restart persistence, an
+  end-to-end run against the in-memory versioned `FakeServer` (two writes, no
+  conflict), and a stale base version that must still produce a real conflict.
+  Removing the fix fails 6 of the 10.
+- `flutter test` — **104 tests** passing (94 + 10).
+
 ## 1.0.0 — 2026-12-02
 
 First release.

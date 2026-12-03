@@ -1,5 +1,7 @@
 # SyncSpool Kit for Flutter
 
+**English** | [简体中文](README_ZH.md)
+
 **Offline-first sync for Flutter — the part that usually breaks in production.**
 A persisted operation queue for optimistic writes, plus the status UI that makes
 it legible. **Zero third-party dependencies.**
@@ -10,7 +12,7 @@ it legible. **Zero third-party dependencies.**
 
 > **This repository is the showcase.** The full source is a commercial kit:
 > **[Gumroad — $2.90](https://stephencolor.gumroad.com/l/flutter-syncspool-kit)** ·
-> [Codester — $15](https://www.codester.com/StephenColor)
+> [Codester — $15](https://www.codester.com/items/77820/syncspool-flutter-offline-first-sync-ui-kit)
 
 ## Why another sync helper
 
@@ -37,11 +39,11 @@ SyncSpool Kit is the queue that takes those four seriously.
 
 | | |
 | --- | --- |
-| **Queue** | Persisted operations, per-entity FIFO, safe coalescing, jittered backoff, dead letters, manual retry/discard, idempotency keys, temp-ID reconciliation, account scoping, clock-skew guard |
+| **Queue** | Persisted operations, per-entity FIFO, safe coalescing, jittered backoff, dead letters, manual retry/discard, idempotency keys, temp-ID reconciliation, acknowledged-version passthrough, account scoping, clock-skew guard |
 | **Conflicts** | Server wins / client wins / field merge / ask the user, merge-loop cap, field-by-field sheet |
 | **UI** | Status chip, offline banner, per-row badges, pending-changes sheet with countdown, sync inspector with filters, JSON copy and timeline log |
 | **Demo** | *Field Notes* on a fake versioned server — offline switch, 1.2 s latency, injected failures, remote-edit conflict |
-| **Quality** | `flutter analyze` clean, **94 tests**, light/dark, 320 dp at 3.0× text |
+| **Quality** | `flutter analyze` clean, **104 tests**, light/dark, 320 dp at 3.0× text |
 
 <p align="center">
   <img src="showcase/demo.gif" alt="Offline edit queues, reconnects, syncs" width="300">
@@ -94,7 +96,7 @@ The server contract is one table: success with `serverId`/`serverRecord`/
 ## Get it
 
 - **[Gumroad — $2.90](https://stephencolor.gumroad.com/l/flutter-syncspool-kit)** — full source, demo app, README (EN/ZH), CHANGELOG, commercial licence.
-- **[Codester](https://www.codester.com/StephenColor)** — same kit, $15 including the platform fee.
+- **[Codester — $15](https://www.codester.com/items/77820/syncspool-flutter-offline-first-sync-ui-kit)** — same kit, $15 including the platform fee.
 
 If you find a sync bug this kit does not handle, open an issue and describe the
 sequence. I read them.
