@@ -336,3 +336,31 @@ tool/                             打包与营销素材
 商业授权，一次买断，可用于不限数量的 App。详见 [`LICENSE-COMMERCIAL.md`](LICENSE-COMMERCIAL.md)。禁止把源码作为模板/套件二次分发。
 
 Flutter 与 Dart 是 Google LLC 的商标。本套件与 Google 无隶属或背书关系。
+
+---
+
+## Flutter Production Suite 全家桶
+
+十款零依赖 Flutter 套件，合计 1,676 项测试。本仓是其中之一——[10-in-1 全家桶](https://stephencolor.gumroad.com/l/flutter-production-suite) 一次拿到全部十款，**$14.90**，逐款单买则要 $29.00。
+
+<p align="center">
+  <a href="https://stephencolor.gumroad.com/l/flutter-production-suite">
+    <img src="showcase/series-cover-1280x720.png" alt="Flutter Production Suite 十款套件" width="880">
+  </a>
+</p>
+
+| # | 套件 | 它解决什么 |
+|---|------|-----------|
+| 01 | [AI Starter Kit](https://github.com/StephenColor/flutter-ai-starter-kit) | 流式 AI 对话 + 订阅付费墙 |
+| 02 | [VoiceMode Kit](https://github.com/StephenColor/flutter-voice-mode-kit) | 全屏语音助手：波形、聆听与打断 |
+| 03 | [StreamKit](https://github.com/StephenColor/flutter-streaming-markdown-kit) | 流式 Markdown 聊天界面：代码块与工具调用卡片 |
+| 04 | [PaywallFlow Kit](https://github.com/StephenColor/flutter-paywall-flow-kit) | 六套付费墙与试用漏斗，共用一套购买状态机 |
+| 05 | **SyncSpool Kit**（本套件） | 离线优先同步队列与同步状态 UI |
+| 06 | [FirstRun Kit](https://github.com/StephenColor/flutter-firstrun-kit) | 首启引导、权限预热与聚光灯导览 |
+| 07 | [FormCraft Kit](https://github.com/StephenColor/flutter-formcraft-kit) | 多步向导表单：异步校验、分支与草稿续填 |
+| 08 | [PaletteKit](https://github.com/StephenColor/flutter-palette-kit) | 命令面板：模糊搜索、排序与标签分面 |
+| 09 | [SlotForge Kit](https://github.com/StephenColor/flutter-slotforge-kit) | 预约时段、日程与跨时区墙钟时间 |
+| 10 | [BoardForge Kit](https://github.com/StephenColor/flutter-boardforge-kit) | 看板引擎：分数排序键、WIP 上限、批量撤销 |
+
+每个仓库的授权一致：可用于任意数量的 App、可修改、可闭源发布。购买全家桶拿到的是同样的十个包，
+外加一份总览 README 和一个列明每款版本与测试数的清单。
