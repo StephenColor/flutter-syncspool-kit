@@ -1,5 +1,9 @@
 # SyncSpool Kit for Flutter
 
+> ### 🎮 [在线交互试玩 →](https://stephencolor.github.io/flutter-ai-starter-kit/)
+>
+> 这一系列套件的可点击 HTML 演示：流式 Markdown 对话、一次完整语音回合、一块看板，十款套件一页看完。不用安装、不用注册。
+
 [English](README.md) | **简体中文**
 
 **一套读得懂、测得过、能直接上线的离线优先同步队列。** 乐观写入、可持久化的操作队列、幂等重试、临时 ID 回填、用户能真正拍板的冲突策略、逐行同步徽标、待同步面板与内置检查器——**零第三方依赖**。
