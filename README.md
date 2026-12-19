@@ -15,7 +15,7 @@ it legible. **Zero third-party dependencies.**
 </p>
 
 > **This repository is the showcase.** The full source is a commercial kit:
-> **[Gumroad — $2.90](https://stephencolor.gumroad.com/l/flutter-syncspool-kit)** ·
+> **[Gumroad — $1.90](https://stephencolor.gumroad.com/l/flutter-syncspool-kit)** ·
 > [Codester — $15](https://www.codester.com/items/77820/syncspool-flutter-offline-first-sync-ui-kit)
 
 ## Why another sync helper
@@ -99,7 +99,7 @@ The server contract is one table: success with `serverId`/`serverRecord`/
 
 ## Get it
 
-- **[Gumroad — $2.90](https://stephencolor.gumroad.com/l/flutter-syncspool-kit)** — full source, demo app, README (EN/ZH), CHANGELOG, commercial licence.
+- **[Gumroad — $1.90](https://stephencolor.gumroad.com/l/flutter-syncspool-kit)** — full source, demo app, README (EN/ZH), CHANGELOG, commercial licence.
 - **[Codester — $15](https://www.codester.com/items/77820/syncspool-flutter-offline-first-sync-ui-kit)** — same kit, $15 including the platform fee.
 
 If you find a sync bug this kit does not handle, open an issue and describe the
@@ -116,7 +116,7 @@ source. See [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md).
 ## The Flutter Production Suite
 
 Ten zero-dependency Flutter kits, 1,676 tests between them. This one is part of the series — the
-[10-in-1 bundle](https://stephencolor.gumroad.com/l/flutter-production-suite) is all ten for **$14.90**, against $29.00 bought one at a time.
+[10-in-1 bundle](https://stephencolor.gumroad.com/l/flutter-production-suite) is all ten for **$14.90**, against $19.00 bought one at a time.
 
 <p align="center">
   <a href="https://stephencolor.gumroad.com/l/flutter-production-suite">
