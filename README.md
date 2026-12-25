@@ -115,7 +115,7 @@ source. See [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md).
 
 ## The Flutter Production Suite
 
-Ten zero-dependency Flutter kits, 1,677 tests between them. This one is part of the series — the
+Ten zero-dependency Flutter kits, 1,699 tests between them. This one is part of the series — the
 [10-in-1 bundle](https://stephencolor.gumroad.com/l/flutter-production-suite) is all ten for **$14.90**, against $19.00 bought one at a time.
 
 <p align="center">
