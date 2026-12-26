@@ -38,7 +38,7 @@ SyncSpool Kit 认真处理这四件事，并把这些状态做成看得懂的界
 | **状态界面** | `SyncStatusChip`、`SyncBanner`、`SyncBadge`、`PendingChangesSheet`、`SyncInspectorScreen`（筛选、复制 JSON、时间线日志） |
 | **演示 App** | *Field Notes*：带假版本服务器的笔记应用，可切离线、慢网、注入失败，还能在“另一台设备”修改记录制造真实冲突 |
 | **文档** | 本文件、[`README.md`](README.md)、`CHANGELOG.md`、服务端契约 |
-| **质量** | `flutter analyze` 无问题、**104 项测试**、深浅主题、320dp 与 3.0 倍字号实测、ZIP 解压复测 |
+| **质量** | `flutter analyze` 无问题、**110 项测试**、深浅主题、320dp 与 3.0 倍字号实测、ZIP 解压复测 |
 
 ## 快速开始
 
@@ -292,7 +292,7 @@ flutter run
 
 ```bash
 flutter analyze   # No issues found
-flutter test      # 104 tests
+flutter test      # 110 tests
 ```
 
 覆盖范围：
@@ -331,7 +331,7 @@ lib/
     screens/  sync_inspector_screen.dart
     theme/    sync_theme.dart
     demo/     demo_app.dart、demo_notes.dart、fake_server.dart
-test/                             104 项测试
+test/                             110 项测试
 tool/                             打包与营销素材
 ```
 
@@ -345,7 +345,7 @@ Flutter 与 Dart 是 Google LLC 的商标。本套件与 Google 无隶属或背�
 
 ## Flutter Production Suite 全家桶
 
-十款零依赖 Flutter 套件，合计 1,699 项测试。本仓是其中之一——[10-in-1 全家桶](https://stephencolor.gumroad.com/l/flutter-production-suite) 一次拿到全部十款，**$14.90**，逐款单买则要 $19.00。
+十款零依赖 Flutter 套件，合计 1,731 项测试。本仓是其中之一——[10-in-1 全家桶](https://stephencolor.gumroad.com/l/flutter-production-suite) 一次拿到全部十款，**$14.90**，逐款单买则要 $19.00。
 
 <p align="center">
   <a href="https://stephencolor.gumroad.com/l/flutter-production-suite">

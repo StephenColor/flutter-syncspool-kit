@@ -47,7 +47,7 @@ SyncSpool Kit is the queue that takes those four seriously.
 | **Conflicts** | Server wins / client wins / field merge / ask the user, merge-loop cap, field-by-field sheet |
 | **UI** | Status chip, offline banner, per-row badges, pending-changes sheet with countdown, sync inspector with filters, JSON copy and timeline log |
 | **Demo** | *Field Notes* on a fake versioned server — offline switch, 1.2 s latency, injected failures, remote-edit conflict |
-| **Quality** | `flutter analyze` clean, **104 tests**, light/dark, 320 dp at 3.0× text |
+| **Quality** | `flutter analyze` clean, **110 tests**, light/dark, 320 dp at 3.0× text |
 
 <p align="center">
   <img src="showcase/demo.gif" alt="Offline edit queues, reconnects, syncs" width="300">
@@ -115,7 +115,7 @@ source. See [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md).
 
 ## The Flutter Production Suite
 
-Ten zero-dependency Flutter kits, 1,699 tests between them. This one is part of the series — the
+Ten zero-dependency Flutter kits, 1,731 tests between them. This one is part of the series — the
 [10-in-1 bundle](https://stephencolor.gumroad.com/l/flutter-production-suite) is all ten for **$14.90**, against $19.00 bought one at a time.
 
 <p align="center">

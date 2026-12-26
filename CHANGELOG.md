@@ -3,6 +3,38 @@
 All notable changes to `flutter_syncspool_kit`. The kit is sold as source; each
 release is a complete drop-in replacement for `lib/`.
 
+## 1.1.1 — 2026-12-26
+
+### Fixed
+
+- **Coalescing is scoped to the active account.** Enqueueing an update after
+  `switchAccount()` could merge another account's write for the same entity id
+  into an operation owned by the previous account. That operation was never
+  sent under the new account, so the edit stayed queued forever. Pending
+  operations are now coalesced only with operations of the same `accountId`,
+  and one account's queued operations no longer block the same entity for
+  another account (`_nextEligible`), nor receive a version/base payload
+  acknowledged for another account.
+- **`resolveConflict(…, ConflictChoice.merge)` re-sends under a fresh
+  operation id.** The merge branch reused the parked operation's id — the
+  idempotency key — with a rewritten payload, breaking the contract that a new
+  payload never reuses an old key. It now builds a new operation exactly like
+  `keepLocal` and the automatic merge.
+- **Disposing the queue while async work is pending no longer throws
+  `A SyncQueue was used after being disposed.`** Every public async entry point
+  (`init`, `create` / `update` / `delete`, `syncNow`, `retry`, `retryAllFailed`,
+  `discard`, `resolveConflict`, `switchAccount`, `clearLog`) and the internal
+  send/response paths now re-check `_disposed` after every `await`, and all
+  notifications go through a guarded `_notify()`.
+
+### Tests
+
+- 6 new tests (110 total): account-scoped coalescing and delivery, the merge
+  operation id, and disposal right after `syncNow()`, `create()`, `update()` /
+  `delete()`, plus disposal while a request is in flight. Removing the fixes
+  makes them fail.
+- `flutter analyze` — no issues. `flutter test` — **110 tests** passing.
+
 ## 1.1.0 — 2026-12-03
 
 ### Fixed
